@@ -1,1 +1,3 @@
-# tds-ga6-q2-1797456867
+# Task 2: The chart without a CSV
+
+Automated extraction script and reporting for GA6.
