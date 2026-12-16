@@ -1,0 +1,1 @@
+Automated data extraction script for extracting exact revenue from the interactive chart.
